@@ -2,7 +2,7 @@
 
 A centralized collection of standalone, QuickJS-compliant streaming plugins packaged for the **TAVRO** ecosystem. Each provider returns normalized direct CDN links (`mp4` / `mkv`) or playlists (`m3u8`) complete with Server/Subserver labels, Adaptive HLS vs Single-Quality metadata, HDR/codec/audio tags, and WebVTT subtitles.
 
-## Available Providers (`v3.1.0`)
+## Available Providers (`v1.0.0`)
 
 | ID | Provider Name | Primary Domain | Supported Types | Version | Key Streaming Features |
 | :--- | :--- | :--- | :--- | :--- | :--- |

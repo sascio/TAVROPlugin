@@ -1,6 +1,6 @@
 {
   "name": "TAVROPlugin",
-  "version": "3.10.1",
+  "version": "1.0.0",
   "scrapers": [
     {
       "id": "movy",
